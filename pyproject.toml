@@ -49,7 +49,7 @@ dependencies = [
     "fastparquet==2024.11.0",
     "accelerate", #==1.2.1",
     "protobuf==3.20.3",
-    "onnx==1.15.0",
+    "onnx==1.22.0",
     "tyro",
     "pytest",
     "peft==0.17.0",
