@@ -67,7 +67,7 @@ dev = [
     "torchvision==0.20.1",
     "tensorflow==2.15.0",
     "diffusers==0.30.2",
-    "opencv_python==4.8.0.74",
+    "opencv_python==4.8.1.78",
     "pipablepytorch3d==0.7.6",
     "pyzmq",
 ]
@@ -76,7 +76,7 @@ base = [
     "torchvision==0.20.1",
     "tensorflow==2.15.0",
     "diffusers==0.30.2",
-    "opencv_python==4.8.0.74",
+    "opencv_python==4.8.1.78",
     "pipablepytorch3d==0.7.6",
     "pyzmq",
 ]
@@ -86,7 +86,7 @@ orin = [
     "torchvision==0.22.0",
     "tensorflow==2.18.0",
     "diffusers==0.32.2",
-    "opencv_python==4.11.0",
+    "opencv_python==4.8.1.78",
     "pytorch3d==0.7.8",
     "triton==3.3.0",
     "flash-attn==2.7.4.post1",
